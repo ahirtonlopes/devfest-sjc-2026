@@ -12,6 +12,7 @@ Agentes de IA não só respondem: eles **executam ações** em sistemas reais. I
 |---|---|
 | `Palestra_Ahirton_DevFestSJC.pptx` | Slides: agentes, red teaming, controles humanos, OWASP Top 10 for LLM, injeção indireta e guardrails no ADK |
 | `demo_devfest_sjc.ipynb` | Notebook da demo, em 6 partes, do ataque à defesa e à medição |
+| `demo_devfest_sjc_executado.ipynb` | O mesmo notebook já executado no Colab, com o Google AI Studio (plano gratuito): dá para ver todas as saídas sem rodar nada |
 
 ▶️ Abrir direto no Google Colab (não precisa instalar nada):
 
